@@ -11,7 +11,7 @@ public class Artist {
         if (genre == null || genre.isBlank()){
             this.genre = "other";
         }else{this.genre = genre;}
-        // 3. debutYear: 1900 <= debutYear <= 2026 → оставляем, иначе 0
+        
         if (debutYear < 1900 || debutYear > 2026){
             this.debutYear = 0;
         } else{this.debutYear = debutYear;}
